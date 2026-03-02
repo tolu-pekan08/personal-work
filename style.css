@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #222;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    background: #111;
+}
+
+.nav {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo {
+    color: #fff;
+}
+
+.nav-link {
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.nav-link a.active,
+.nav-links a:hover{
+    text-decoration:underline;
+}
+
+.hero {
+    padding:4rem 0;
+}
+
+.page {
+    padding:3rem 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    background: #111;
+    color: #fff;
+    text-decoration: none;
+    margin-top: 1rem;
+}
+
+.btn.outline {
+    background:transparent;
+    border:2px solid #111;
+    color: #111;
+}
+
+.btn.small {
+    padding:0.4rem 0.8rem;
+}
+
+.project-card,
+.service {
+    border:1px solid #ddd;
+    padding: 1.5rem;
+}
+
+.contact-form {
+    display:flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form input,
+.contactform textarea {
+    padding: 0.7rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem 0;
+    background: gray;
+    margin-top: 2rem;
+}
